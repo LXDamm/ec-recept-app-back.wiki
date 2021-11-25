@@ -1,4 +1,4 @@
-Klona ner repot om du inte redan gjort med HTTP: `git clone https://github.com/LexxUtopia/ec-recept-app-front.git` eller SSH: `git clone git@github.com:LexxUtopia/ec-recept-app-front.git`
+Klona ner repot om du inte redan gjort med HTTP: `git clone https://github.com/LexxUtopia/ec-recept-app-back.git` eller SSH: `git clone git@github.com:LexxUtopia/ec-recept-app-back.git`
 
 # Branches
 
